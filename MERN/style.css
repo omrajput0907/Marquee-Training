@@ -1,0 +1,10 @@
+div{
+    background-color: bisque;
+    text-align: center;
+    width: 400px;
+    display: grid;
+    place-items: center;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 10px;
+}

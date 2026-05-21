@@ -1,0 +1,9 @@
+div{
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    width:fit-content;
+    border-radius: 5%;
+    border: 10px;
+    align-items: center;
+}
