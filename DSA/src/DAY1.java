@@ -8,5 +8,6 @@ public class DAY1 {
 
         char c2='O';
         String s2=Character.toString(c2);
+        System.out.print("Hello");
     }
 }
