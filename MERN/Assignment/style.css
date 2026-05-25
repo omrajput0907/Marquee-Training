@@ -1,0 +1,17 @@
+.info-card{
+    background-color: gray;
+    border: 2px solid;
+    width: fit-content;
+    height: fit-content;
+    padding: 10px;
+    float: left;
+    margin: 10px;
+    align-content: center;
+    box-shadow: 3px 3px gray;
+}
+.action-btn{
+    border: 2px solid;
+    background-color: green;
+    color: white;
+    
+;

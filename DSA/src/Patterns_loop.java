@@ -20,12 +20,7 @@ public class Patterns_loop {
 //        }
     }
     public static void main(String[] args){
-        int n=6 ;
-
-
-
-
-
+        int n=6         ;
 
         /*
          **
