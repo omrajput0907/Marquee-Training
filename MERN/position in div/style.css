@@ -1,0 +1,49 @@
+.container{
+    display: flex;
+    float: left;
+    margin: 10px;
+    background-color: #EAD7C3;
+    height: 400px;
+    width: 400px;
+    border-radius: 35px ;
+    position: relative;
+    box-shadow: 3px 3px #22C55E;
+}
+
+.icon:hover{
+    background-color: #22C55E;
+}
+.icon{
+    background-color: #F5F5DC;
+    padding: 18px;
+    width: fit-content;
+    font-size: 15px;
+    border-radius: 100%;
+    color: black;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+.cart:hover{
+    background-color: #22C55E;
+}
+.cart{
+    background-color: #C9CAAC;
+    border-radius: 10px;
+    position:absolute;
+    top: 80%;
+    left: 35%;    
+}
+img{
+    border: 1px solid #22C55E;
+    border-radius: 4px; 
+    position: absolute;
+    top: 78px;
+    left: 128px;
+}
+.price{
+    position: absolute;
+    top: 70%;
+    left: 35%;
+
+}

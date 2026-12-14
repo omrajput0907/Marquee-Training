@@ -1,0 +1,65 @@
+body{
+    background-color: aqua;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.container{
+    width: 95%;
+    background-color: white;    
+    border: 10px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 5px;
+}
+.nav{
+    justify-content: space-between;
+    display: flex;
+    margin: 10px;
+   
+}
+.sign_box{
+    background-color: #1370FD;
+    color: white;
+    padding: 10px;
+    border: 0px;
+    border-radius: 4px;
+    height: 50px;
+}
+.sign_in{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-image: url("download\ \(1\).jpg");
+    background-size: cover;
+    /* background-repeat: no-repeat; */
+    color: aliceblue;
+    height: 600px;
+    background-position: center;                        
+}
+form{
+    padding: 0px;
+}
+.sign_in span{
+    background-color: #1370FD;
+    padding: 5px;
+    border-radius: 5px;
+}
+input{
+    border: 0;
+    padding: 10px;
+    border-radius: 5px;
+}
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.fully{
+    border: 0px;
+    height: 200px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 10px;
+    background-color: white;
+}

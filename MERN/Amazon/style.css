@@ -1,0 +1,36 @@
+#navi{
+    border: 2px solid;
+    height: fit-content;
+    background-color: rgb(46, 39, 39);
+    border-radius: 5px;
+    position: sticky;
+    top :0px;
+}
+#navi h3{
+    color: white;
+}
+body{
+    background-color: gray;
+}
+
+#Amazon_icon{
+    text-align: center;
+    
+
+}
+.cards:hover{
+    background-color: grey;
+}
+.cards{
+    border: 2px solid;
+    background-color: rgb(104, 104, 95);
+    border-radius: 5px;
+    padding: 10px;
+    margin: 50px;
+    height: 400px;
+    width: 250px;
+    float: left;
+    display: flex;
+    box-shadow: 3px 3px rgb(104, 104, 95);
+    transition: 0.3s;
+}

@@ -1,10 +1,36 @@
-div{
+body {
     background-color: bisque;
-    text-align: center;
-    width: 400px;
-    display: grid;
-    place-items: center;
-    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+}
+.container {
+    background-color: beige;
+    width: fit-content;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.div2{
+    flex-direction: row;
+    display: flex;
+
+}
+.div1{
+    flex-direction: row;
+    display: flex;
+
+}
+#box2{
+    flex-grow: 2;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    margin: 5px;
     border-radius: 10px;
-    box-shadow: 10px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
 }
